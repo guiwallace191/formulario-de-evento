@@ -1,0 +1,63 @@
+.titulo {
+    color: white;
+    padding-top: 80px;
+    padding-left: 352px;
+
+}
+
+.textinho {
+    color: #42d3ff;
+    font-family: Arial;
+    padding-left: 352px;
+}
+
+.cabecalho {
+    background-color: black;
+    padding: 30px;
+    margin: -10px;
+    width: 1440;
+    height: 368;
+    opacity: 1;
+
+}
+body {
+    background-color: #d9d9d9;
+}
+
+.formulario {
+    background-color: rgb(255, 255, 255);
+    width: 736;
+    height: 1430;
+    top: 282px;
+    left: 351px;
+    opacity: 1;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 64px;
+    gap: 48px;
+
+}
+
+.parenteses {
+    padding-top: 10px;
+    color: #e6e6f0;
+}
+hr {
+    color: #e6e6f0;
+}
+.caixa {
+    display: block;
+    width: 608;
+    height: 56;
+    top: 32px;
+    border-width: 1px;
+    opacity: 1;
+    border-radius: 1px;
+
+}
+.label {
+    margin-top: 10px;
+}
+.label1 {
+    display: block;
+}
